@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>广州旅游 | 30个热门景点</title>
+    <meta
+      name="description"
+      content="广州旅游网站，收录30个广州热门景点，支持点击进入景点详情页查看交通路线、开放信息和官网链接。"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-frame">
+      <header class="site-header">
+        <div class="brand-row">
+          <a class="brand-link" href="./index.html">📍 广州旅游</a>
+          <nav class="main-nav">
+            <a href="#hero">首页</a>
+            <a href="#spots">景点</a>
+            <a href="#food">美食</a>
+            <a href="#culture">文化</a>
+            <a href="#tips">攻略</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-banner" id="hero">
+          <div class="hero-carousel" id="hero-carousel"></div>
+          <div class="hero-overlay"></div>
+          <div class="hero-dot"></div>
+          <div class="hero-inner">
+            <h1>欢迎来到广州</h1>
+            <p>千年商都，美食之都，羊城魅力</p>
+            <a class="hero-cta" href="#spots">开始探索</a>
+          </div>
+          <div class="carousel-dots hero-dots" id="hero-dots"></div>
+        </section>
+
+        <section class="section-block" id="spots">
+          <div class="section-title">
+            <h2>🏛 30 个热门景点</h2>
+            <p>筛选广州景点并点击进入二级详情页</p>
+          </div>
+
+          <div class="search-row">
+            <input id="search-input" type="search" placeholder="搜索景点" />
+            <button class="search-button" type="button">搜索</button>
+          </div>
+
+          <div class="filter-pills" id="quick-filters"></div>
+
+          <div class="toolbar compact-toolbar">
+            <label class="field">
+              <span>区域筛选</span>
+              <select id="district-filter">
+                <option value="all">全部区域</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>类别筛选</span>
+              <select id="category-filter">
+                <option value="all">全部类别</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="counter-note">当前共 <strong id="spot-count">30</strong> 个景点</div>
+          <section class="spot-grid" id="card-grid" aria-live="polite"></section>
+        </section>
+
+        <section class="section-block" id="food">
+          <div class="section-title">
+            <h2>🍜 美食推荐</h2>
+            <p>来广州，吃一定要安排进路线里</p>
+          </div>
+          <div class="mini-grid">
+            <article class="mini-card"><span>🥟</span><strong>早茶点心</strong><p>虾饺、烧卖、叉烧包、肠粉</p></article>
+            <article class="mini-card"><span>🍗</span><strong>白切鸡</strong><p>皮爽肉滑，最经典粤菜之一</p></article>
+            <article class="mini-card"><span>🦆</span><strong>烧鹅</strong><p>皮脆汁香，配饭也很稳</p></article>
+            <article class="mini-card"><span>🍜</span><strong>云吞面</strong><p>老广面食代表，鲜香耐吃</p></article>
+            <article class="mini-card"><span>🍲</span><strong>煲仔饭</strong><p>锅巴香气足，冬天尤其合适</p></article>
+            <article class="mini-card"><span>🍮</span><strong>双皮奶</strong><p>甜品线里的高人气选手</p></article>
+            <article class="mini-card"><span>🦀</span><strong>清蒸海鲜</strong><p>讲究食材本味，适合聚餐</p></article>
+            <article class="mini-card"><span>🍵</span><strong>凉茶</strong><p>带点本地生活感的味道</p></article>
+          </div>
+        </section>
+
+        <section class="section-block" id="culture">
+          <div class="section-title">
+            <h2>🎭 文化特色</h2>
+            <p>广州不只有景点，也有鲜明城市气质</p>
+          </div>
+          <div class="culture-row">
+            <article class="culture-item"><span>🎪</span><strong>粤剧</strong><p>国家级非遗，广州传统艺术代表</p></article>
+            <article class="culture-item"><span>🏮</span><strong>骑楼</strong><p>老城街区最有辨识度的建筑语言</p></article>
+            <article class="culture-item"><span>🍵</span><strong>饮茶文化</strong><p>一盅两件，是广州生活方式的一部分</p></article>
+            <article class="culture-item"><span>🏛️</span><strong>岭南建筑</strong><p>木雕、砖雕、灰塑共同构成城市审美</p></article>
+          </div>
+        </section>
+
+        <section class="section-block" id="tips">
+          <div class="section-title">
+            <h2>🧭 旅游攻略</h2>
+            <p>第一次来广州，先把这几条记住</p>
+          </div>
+          <div class="tips-grid">
+            <article class="tip-card">
+              <h3>最佳游览时间</h3>
+              <p>秋冬最舒服，春季也适合逛老城和公园。夏季偏热，建议把户外安排在上午或傍晚。</p>
+            </article>
+            <article class="tip-card">
+              <h3>交通指南</h3>
+              <p>市区景点优先地铁，老城区不建议频繁自驾。番禺和南沙线路可考虑打车或自驾。</p>
+            </article>
+            <article class="tip-card">
+              <h3>住宿建议</h3>
+              <p>第一次来广州，住北京路、珠江新城、海珠广场周边更方便，交通和餐饮都成熟。</p>
+            </article>
+            <article class="tip-card">
+              <h3>预算参考</h3>
+              <p>老城线成本较低；长隆、登塔、夜游这类项目会拉高预算，建议按兴趣选重点。</p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <a class="brand-link footer-brand" href="./index.html">📍 广州旅游</a>
+          <p>城市漫游、美食地图、景点导览</p>
+        </div>
+        <div>
+          <h4>快速链接</h4>
+          <a href="#spots">景点</a>
+          <a href="#food">美食</a>
+          <a href="#culture">文化</a>
+          <a href="#tips">攻略</a>
+        </div>
+        <div>
+          <h4>说明</h4>
+          <p>景点开放时间和预约规则请以官方页面为准。</p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
