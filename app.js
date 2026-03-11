@@ -13,15 +13,15 @@ const heroDots = document.getElementById("hero-dots");
 const heroSlides = [
   {
     title: "广州塔",
-    image: "https://source.unsplash.com/1600x900/?guangzhou,canton,tower&sig=11"
+    image: "./assets/hero-guangzhou-tower.svg"
   },
   {
     title: "珠江夜景",
-    image: "https://source.unsplash.com/1600x900/?guangzhou,night,city&sig=12"
+    image: "./assets/hero-pearl-river.svg"
   },
   {
     title: "广州老城",
-    image: "https://source.unsplash.com/1600x900/?guangzhou,old,street&sig=13"
+    image: "./assets/hero-old-town.svg"
   }
 ];
 

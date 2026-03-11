@@ -1,0 +1,41 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5368F0"/>
+      <stop offset="1" stop-color="#9B67E8"/>
+    </linearGradient>
+    <linearGradient id="towerGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FF8A65"/>
+      <stop offset="1" stop-color="#FFD180"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg1)"/>
+  <g opacity="0.18">
+    <circle cx="220" cy="120" r="90" fill="white"/>
+    <circle cx="1370" cy="180" r="120" fill="white"/>
+    <circle cx="1290" cy="760" r="160" fill="white"/>
+  </g>
+  <rect y="720" width="1600" height="180" fill="#293C54"/>
+  <g opacity="0.15" stroke="white">
+    <path d="M0 760H1600"/>
+    <path d="M0 800H1600"/>
+    <path d="M0 840H1600"/>
+  </g>
+  <g transform="translate(730 190)">
+    <ellipse cx="70" cy="430" rx="180" ry="38" fill="#1F2A44" opacity="0.25"/>
+    <path d="M70 0L98 130L120 380H20L42 130L70 0Z" fill="url(#towerGlow)"/>
+    <path d="M38 120H102L115 208H25L38 120Z" fill="#FF7043"/>
+    <path d="M26 208H114L126 318H14L26 208Z" fill="#F4511E"/>
+    <path d="M14 318H126L140 430H0L14 318Z" fill="#D84315"/>
+    <path d="M48 40H92L86 98H54L48 40Z" fill="#FFE0B2"/>
+    <path d="M48 40L70 14L92 40H48Z" fill="#FFD180"/>
+    <g stroke="white" stroke-width="5" opacity="0.5">
+      <path d="M34 210L106 314"/>
+      <path d="M106 210L34 314"/>
+      <path d="M28 120L112 208"/>
+      <path d="M112 120L28 208"/>
+      <path d="M20 318L120 430"/>
+      <path d="M120 318L20 430"/>
+    </g>
+  </g>
+</svg>
